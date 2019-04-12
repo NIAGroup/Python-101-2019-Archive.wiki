@@ -136,7 +136,7 @@ e.g. `git commit -all -m "this is my commit message"` (commits everything in you
 
 e.g. `git commit myNewFiles.txt -m "this is my commit message"` (commits a specified file from your staging area)
 
-**NOTE:** You cannot commit without adding first. 
+**NOTE:** You cannot commit without adding first.   
 **NOTE:** You will be required to provide a comment for each commit attempt.
 
 log - lists all the changes that have transpired in your local repository
