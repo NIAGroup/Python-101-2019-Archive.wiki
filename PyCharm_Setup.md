@@ -37,5 +37,5 @@ Note:
 9. Create a Stepik Account and install the "Introduction to Python" module  
     > Note: Make sure that the "Introduction to Python" module instructor is JetBrains 
              
-    > File --> Browse Courses --> Click Log in to Stepik --> Create Stepik Account --> Introduction to Python --> Join    
+    > File --> Learn and Teach --> Browse Courses --> Click Log in to Stepik --> Create Stepik Account --> Introduction to Python --> Join    
         
