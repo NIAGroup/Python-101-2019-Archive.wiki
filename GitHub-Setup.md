@@ -9,7 +9,7 @@
    > Recommended: 32bit version  
    > Choose all default settings
 4. While inside of the git bash commandline, modify proxy to support github access by executing
-   > ```git config --proxy=https//proxy-us.intel.com:911 ```    
+   > ```git config --global http.proxy http://10.7.211.16:911```    
     
    > Note: Git bash will be used to make updates to the repository and submit them to the remote repository
 5. Clone Repository   
